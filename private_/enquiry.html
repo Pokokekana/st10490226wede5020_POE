@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Service Enquiry | EcoFix Plumbing</title>
+    <link rel="stylesheet" href="styie.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+</head>
+<body>
+  <header>
+        <img src="_images/logo.png" alt=" Logo" width="700" height="200">
+    <h1>Service Enquiry</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Eco Blog</a>
+      <a href="contact.html">Contact</a>
+      <a href="enquiry.html">Enquiry</a>
+    </nav>
+  </header>
+
+  <main>
+    <form id="enquiryForm">
+      <label for="name">Full Name:</label><br>
+      <input type="text" id="name" name="name" required><br>
+
+      <label for="email">Email Address:</label><br>
+      <input type="email" id="email" name="email" required><br>
+
+      <label for="service">Service/Product Interested In:</label><br>
+      <select id="service" name="service" required>
+        <option value="">--Select--</option>
+        <option value="Leak Repair">Leak Repair</option>
+        <option value="Greywater System">Greywater System</option>
+        <option value="Rainwater Harvesting">Rainwater Harvesting</option>
+      </select><br>
+
+      <label for="details">Additional Details:</label><br>
+      <textarea id="details" name="details" rows="4" required></textarea><br>
+
+      <button type="submit">Submit Enquiry</button>
+    </form>
+    <p id="enquiryConfirmation"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 EcoFix Plumbing Services</p>
+  </footer>
+
+  <script>
+    document.getElementById('enquiryForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('enquiryConfirmation').textContent = "Thanks for your enquiry! We'll get back to you shortly.";
+    });
+  </script>
+</body>
+</html>
